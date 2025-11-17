@@ -1,0 +1,12 @@
+Remaining files to update for mobile:
+1. JobOrderList.tsx
+2. AssetList.tsx
+3. InvoiceList.tsx
+4. SupplierList.tsx
+
+All need:
+- Mobile responsive headers (flex-col sm:flex-row)
+- Mobile cards (block lg:hidden)
+- Desktop tables (hidden lg:block)
+- Responsive dialogs (max-w-[95vw] sm:max-w-2xl)
+- Color theme applied (#34656D, #FAF8F1, #FAEAB1, #334443)
